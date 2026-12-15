@@ -39,7 +39,7 @@
     "国家发展改革委"
   ],
   "errors": [
-    "海关总署: HTTP Error 504: Gateway Time-out",
+    "海关总署: HTTP Error 502: Bad Gateway",
     "DCE: <urlopen error [Errno 101] Network is unreachable>"
   ],
   "fingerprint": "7a101c29f084a8307b6d2bead8dec22e55c4c2097b517c297d909f9f1d7163e7"
