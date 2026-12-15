@@ -1,10 +1,19 @@
 {
   "date": "2026年12月15日",
-  "generatedAt": "2026-12-12T23:58:05+08:00",
+  "generatedAt": "2026-12-15T13:26:26+08:00",
   "title": "焦煤日报｜2026年12月15日",
-  "summary": "暂无可用的 DCE 日行情；最近 24 小时汇总 0 条公开来源信息。",
+  "summary": "暂无可用的 DCE 日行情；最近 24 小时汇总 1 条公开来源信息。",
   "market": null,
-  "items": [],
+  "items": [
+    {
+      "title": "跌近4%】财联社12月15日电，国内期货主力合约多数下跌，液化石油气（LPG）跌近4%，燃料油、沥青跌超3%，国际铜跌近3%，红枣、沪铜、甲醇、沪银、豆一跌超2%。涨幅方面，氢氧化锂、集运欧线、纯碱、尿素涨超1%，焦炭、焦煤、对二甲苯涨近1%。",
+      "summary": "财联社公开发布，涉及焦煤产业链动态。",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2562320",
+      "category": "demand",
+      "publishedAt": "2026-12-15T11:31:59+08:00"
+    }
+  ],
   "sources": [
     "大连商品交易所",
     "财联社",
@@ -17,5 +26,5 @@
     "海关总署: HTTP Error 504: Gateway Time-out",
     "DCE: <urlopen error [Errno 101] Network is unreachable>"
   ],
-  "fingerprint": "168fa928719162a843e11bbdecdb450f79d5c95ecd9d7f05a528e7813ac43c79"
+  "fingerprint": "a4aad8315c54c04f2150e44026f32a0b44a2160ccad8fe3286785503b1f82cbe"
 }
