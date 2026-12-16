@@ -1,10 +1,18 @@
 {
   "date": "2026年12月16日",
-  "generatedAt": "2026-12-16T04:47:58+08:00",
+  "generatedAt": "2026-12-16T11:50:14+08:00",
   "title": "焦煤日报｜2026年12月16日",
   "summary": "暂无可用的 DCE 日行情；最近 24 小时汇总 3 条公开来源信息。",
   "market": null,
   "items": [
+    {
+      "title": "财联社12月16日电，国内商品期货开盘涨跌不一，沪锡涨近2%，沪银、铂、聚乙烯、焦煤涨超1%。跌幅方面，燃料油跌超3%，原油跌超2%，豆二、苹果、BR橡胶跌超1%。",
+      "summary": "财联社公开发布，涉及焦煤产业链动态。",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2563289",
+      "category": "market",
+      "publishedAt": "2026-12-16T09:00:30+08:00"
+    },
     {
       "title": "财联社12月15日电，唐山市场部分钢厂对湿熄焦炭上涨50元/吨、干熄焦炭上涨55元/吨，2026年12月18日零点执行。邢台市场部分钢厂对湿熄焦炭上涨50元/吨、干熄焦炭上涨55元/吨，2026年12月18日零点执行。 (Mysteel)",
       "summary": "财联社公开发布，涉及焦煤产业链动态。",
@@ -20,14 +28,6 @@
       "url": "https://www.cls.cn/detail/2562498",
       "category": "demand",
       "publishedAt": "2026-12-15T15:02:04+08:00"
-    },
-    {
-      "title": "跌近4%】财联社12月15日电，国内期货主力合约多数下跌，液化石油气（LPG）跌近4%，燃料油、沥青跌超3%，国际铜跌近3%，红枣、沪铜、甲醇、沪银、豆一跌超2%。涨幅方面，氢氧化锂、集运欧线、纯碱、尿素涨超1%，焦炭、焦煤、对二甲苯涨近1%。",
-      "summary": "财联社公开发布，涉及焦煤产业链动态。",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2562320",
-      "category": "demand",
-      "publishedAt": "2026-12-15T11:31:59+08:00"
     }
   ],
   "sources": [
@@ -39,8 +39,8 @@
     "国家发展改革委"
   ],
   "errors": [
-    "海关总署: HTTP Error 502: Bad Gateway",
+    "海关总署: HTTP Error 504: Gateway Time-out",
     "DCE: <urlopen error [Errno 101] Network is unreachable>"
   ],
-  "fingerprint": "7a101c29f084a8307b6d2bead8dec22e55c4c2097b517c297d909f9f1d7163e7"
+  "fingerprint": "6ef59ad8028cbbb84544e27d5d2de375eb6ae1b44bd99636943224340f76e891"
 }
