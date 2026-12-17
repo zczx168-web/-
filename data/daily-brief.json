@@ -1,8 +1,8 @@
 {
   "date": "2026年12月17日",
-  "generatedAt": "2026-12-17T15:40:02+08:00",
+  "generatedAt": "2026-12-17T23:15:50+08:00",
   "title": "焦煤日报｜2026年12月17日",
-  "summary": "暂无可用的 DCE 日行情；最近 24 小时汇总 2 条公开来源信息。",
+  "summary": "暂无可用的 DCE 日行情；最近 24 小时汇总 1 条公开来源信息。",
   "market": null,
   "items": [
     {
@@ -12,14 +12,6 @@
       "url": "https://www.cls.cn/detail/2564346",
       "category": "supply",
       "publishedAt": "2026-12-17T06:43:34+08:00"
-    },
-    {
-      "title": "财联社12月16日电，国内炼焦煤市场稳中偏强、主焦与肥煤竞拍涨价集中。进口蒙煤偏强运行，甘其毛都口岸库存持续累积已接近230万吨，通关维持千车附近，蒙3#精煤涨10元至1580元/吨、1/3焦原煤涨10元至1080元/吨，蒙5#精煤持平于1756元/吨；港口海运炼焦煤跟随领涨煤种偏强，澳煤克努玛、多尼亚主焦各涨20元/吨。供应端部分煤矿年度任务完成、工作面停减产致产地供给收缩；需求端焦炭首轮提涨将于周五（12月18日零点）落地，湿熄焦涨50元/吨、干熄焦涨55元/吨，下游对主焦补库增加但现金流偏紧，冬储仍以刚需、分批采购为主。 (Mysteel)",
-      "summary": "财联社公开发布，涉及焦煤产业链动态。",
-      "source": "财联社",
-      "url": "https://www.cls.cn/detail/2563986",
-      "category": "supply",
-      "publishedAt": "2026-12-16T18:44:24+08:00"
     }
   ],
   "sources": [
@@ -31,8 +23,8 @@
     "国家发展改革委"
   ],
   "errors": [
-    "海关总署: HTTP Error 502: Bad Gateway",
+    "海关总署: HTTP Error 504: Gateway Time-out",
     "DCE: <urlopen error [Errno 101] Network is unreachable>"
   ],
-  "fingerprint": "31a225c5d8ad05361cf3550d6c45fb12d869358e61e79454a08a531c8bee7201"
+  "fingerprint": "71793e056ccb602438784f5afe1b1dbe5801f7990b1bbe7df0d6d048ee9ed0c7"
 }
