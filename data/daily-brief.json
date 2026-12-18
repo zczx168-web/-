@@ -1,17 +1,33 @@
 {
   "date": "2026年12月18日",
-  "generatedAt": "2026-12-17T23:15:50+08:00",
+  "generatedAt": "2026-12-18T15:01:18+08:00",
   "title": "焦煤日报｜2026年12月18日",
-  "summary": "暂无可用的 DCE 日行情；最近 24 小时汇总 1 条公开来源信息。",
+  "summary": "暂无可用的 DCE 日行情；最近 24 小时汇总 3 条公开来源信息。",
   "market": null,
   "items": [
     {
-      "title": "财联社12月17日电，12月以来，我国气温经历“过山车”式波动。月初多地出现罕见大回暖，800多个国家级气象站最高气温追平或打破当地12月纪录。随后，寒潮南下，中东部大部地区气温断崖式骤降，部分地区累计降温超过20摄氏度。12月15日，全国最大电力负荷达到14.53亿千瓦，突破历史度冬极值。记者采访煤炭、燃气等上市公司获悉，当前冷暖转换频繁，采暖用气、用煤等需求随之波动，面对寒潮带来的负荷尖峰，上游煤矿稳产增供、运输环节高效运转、城燃企业气源储备提前到位，多个环节力保供应。 (上证报)",
+      "title": "财联社12月18日电，国内商品期货多数收涨，液化气涨超5%，瓦楞原纸、多晶硅涨超4%，原油、集运欧线、苹果、甲醇涨超3%，钯、烧碱、瓶片涨超2%。跌幅方面， 焦炭跌超3%，焦煤跌超2%，生猪、PVC跌超1%。",
       "summary": "财联社公开发布，涉及焦煤产业链动态。",
       "source": "财联社",
-      "url": "https://www.cls.cn/detail/2564346",
-      "category": "supply",
-      "publishedAt": "2026-12-17T06:43:34+08:00"
+      "url": "https://www.cls.cn/detail/2565943",
+      "category": "demand",
+      "publishedAt": "2026-12-18T15:00:57+08:00"
+    },
+    {
+      "title": "涨超5%】财联社12月18日电，国内期货主力合约多数上涨，液化石油气（LPG）涨超5%，瓦楞原纸涨超4%，SC原油、苹果、纯苯、甲醇涨超3%，丙烯、瓶片涨近3%。跌幅方面，焦炭跌超3%，焦煤跌超2%，聚氯乙烯（PVC）跌超1%。",
+      "summary": "财联社公开发布，涉及焦煤产业链动态。",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2565782",
+      "category": "demand",
+      "publishedAt": "2026-12-18T11:31:52+08:00"
+    },
+    {
+      "title": "财联社12月18日电，焦煤期货主力合约跌超2%，报1369元/吨。",
+      "summary": "财联社公开发布，涉及焦煤产业链动态。",
+      "source": "财联社",
+      "url": "https://www.cls.cn/detail/2565748",
+      "category": "market",
+      "publishedAt": "2026-12-18T11:02:54+08:00"
     }
   ],
   "sources": [
@@ -23,8 +39,9 @@
     "国家发展改革委"
   ],
   "errors": [
+    "国家统计局: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "海关总署: HTTP Error 504: Gateway Time-out",
     "DCE: <urlopen error [Errno 101] Network is unreachable>"
   ],
-  "fingerprint": "71793e056ccb602438784f5afe1b1dbe5801f7990b1bbe7df0d6d048ee9ed0c7"
+  "fingerprint": "bf9f2a9623c53bc6e6eda1191ced198d15bbf694cb0d96ce791b286e7e879bae"
 }
