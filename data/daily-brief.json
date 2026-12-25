@@ -1,8 +1,8 @@
 {
   "date": "2026年12月26日",
-  "generatedAt": "2026-12-25T23:53:12+08:00",
+  "generatedAt": "2026-12-26T01:18:42+08:00",
   "title": "焦煤日报｜2026年12月26日",
-  "summary": "暂无可用的 DCE 日行情；最近 24 小时汇总 2 条公开来源信息。",
+  "summary": "暂无可用的 DCE 日行情；最近 24 小时汇总 1 条公开来源信息。",
   "market": null,
   "items": [
     {
@@ -12,14 +12,6 @@
       "url": "https://www.cls.cn/detail/2573163",
       "category": "supply",
       "publishedAt": "2026-12-25T18:17:38+08:00"
-    },
-    {
-      "title": "2026年12月焦煤长协煤钢联动浮动值",
-      "summary": "CCTD公开发布，建议结合焦煤供需和期货盘面继续跟踪。",
-      "source": "CCTD",
-      "url": "https://www.cctd.com.cn/show-35-258675-1.html",
-      "category": "market",
-      "publishedAt": "2026-12-25T00:00:00+08:00"
     }
   ],
   "sources": [
@@ -34,5 +26,5 @@
     "海关总署: HTTP Error 504: Gateway Time-out",
     "DCE: <urlopen error [Errno 101] Network is unreachable>"
   ],
-  "fingerprint": "44ebd786ff659d621eb2bb6d1b824d41741dfa4a3bef8de863534477772072bf"
+  "fingerprint": "4ddd0721e51681a7ac939530b33bced1a2fc3317312a25686e56773f9ea91353"
 }
